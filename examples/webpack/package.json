@@ -18,7 +18,7 @@
     "start-server-and-test": "~1.11.7",
     "webpack": "~5.45.1",
     "webpack-cli": "~4.7.2",
-    "webpack-dev-server": "~3.11.2"
+    "webpack-dev-server": "~6.1.0"
   },
   "dependencies": {
     "@ideal-postcodes/core-browser-bundled": "~2.0.0"
