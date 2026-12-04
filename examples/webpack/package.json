@@ -13,7 +13,7 @@
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "cypress": "~6.5.0",
+    "cypress": "~16.5.0",
     "path-browserify": "~1.0.1",
     "start-server-and-test": "~1.11.7",
     "webpack": "~5.45.1",
